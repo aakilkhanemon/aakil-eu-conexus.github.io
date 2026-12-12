@@ -68,18 +68,26 @@
         along with the <a href="https://en.u-bourgogne.fr/">Université de Bourgogne, France</a>, 
         and the <a href="http://www.eng.unicas.it/">University of Cassino, Italy</a> as partner universities.
 
-        Presently, I am also serving as a research scholar at the <a href="https://sites.duke.edu/railabs/">Carl E. Ravin Advanced Imaging Laboratories</a> at <a href="https://www.dukehealth.org/locations/duke-university-medical-center">Duke University Medical Center</a> in the USA. 
-        My research focuses on developing explainable AI methods for the detection and classification of lesions in lung CT images, under the supervision of <a href="https://radiology.duke.edu/profile/joseph-yuan-chieh-lo">Prof. Joseph Lo</a>.
+        I am an Early-Stage Researcher working at the interface of structural bioinformatics, biophysical simulations, and machine learning for small-molecule discovery. My research centers on overcoming false-positive enrichment in virtual screening caused by target conformational plasticity and rigid-body scoring limitations.
         
         <br />
         <br />
         
-        Previously, I served as a research collaborator with <a href="http://sie.scut.edu.cn/2017/0426/c10653a165526/page.htm">Prof. Yongjian Hu's Lab </a>at the <a href="http://sie.scut.edu.cn/main.htm">South China University of Technology</a>
-        and <a href="https://warwick.ac.uk/fac/sci/dcs/people/yu_guan/">Prof. Yu Guan </a>at the <a href="https://warwick.ac.uk/">University of Warwick, UK.</a>
+        Automated Cheminformatics: Engineered modular 14-stage Python/RDKit workflows to process natural product and synthetic libraries, standardizing tautomeric states, macro-pKa profiles, and generating low-energy 3D conformational ensembles (ETKDG v3 / MMFF94).
         
         <br />
         <br />
-    
+
+        Target Conformational Dynamics: Modeled induced-fit loops and flexible catalytic domains (such as the human ACE C-domain and viral targets) using ensemble docking (AutoDock Vina, GNINA CNN scoring) and all-atom molecular dynamics (GROMACS, Desmond).
+       
+        <br />
+        <br />
+
+        Free-Energy Landscapes and Consensus Scoring: Quantified binding energetics via trajectory-derived MM-GBSA decomposition (gmx_MMPBSA), per-residue interaction fingerprints (PLIF), and multi-objective ranking architectures.
+
+        <br />
+        <br /> 
+
         I received my Bachelor's degree in Biotechnology and Genetic Engineering from the <a href="https://uet.edu.pk/">Gopalganj Scienece and Technology university, Gopalganj</a>, Bangladesh. Also, I got the chance to do a Summer of Code internship at <a href="http://www.jsk.t.u-tokyo.ac.jp/"> JSK Lab, University of Tokyo, Japan</a>, working on the prediction of robotics execution failures using deep learning models, with funding from <a href="https://summerofcode.withgoogle.com/"> Google</a>.
 
         <br />
@@ -89,52 +97,8 @@
         <h2 id="research-interests">Research Interests</h2>
         <hr />
 
-        <p align="justify">I have broad interests in medical imaging analysis, deep learning, machine learning, image processing, and natural language processing. My current research topics are about:
+        <p align="justify">I have robust interests in AI-driven computational drug discovery, machine learning, deep learning, and structure-aware molecular design. My current research topics are about:
         </p>    
-            
-        <ul>
-            
-        <li>
-        <p><strong>Medical Image Registration</strong>
-        <br />
-        - deep learning and intensity based lung CT image registration 
-        <br />
-        - intensity based brain image registration
-        <br />
-        - homography based skin image registration</p>
-        </li>
-
-        <li>
-        <p><strong>Medical Image Segmentation</strong>
-        <br />
-        - brain tissue segmentation
-        <br />
-        - breast mass segmentation and classification 
-        <br />
-        - skin lesions segmentation and classification 
-        <br />
-        - diabetic retinopathy lesions segmentation and classification</p>
-        </li>
- 
-        <li>
-        <p><strong>Learning with Low Supervision</strong>
-        <br />
-        - weakly supervised image segmentation
-        <br />
-        - semi-supervised/unsupervised cross-domain image classification</p>
-        </li>
-  
-        <li>
-        <p><strong>Natural Language Processing</strong>
-        <br />
-        - sentiment analysis/emotion AI</p>
-        </li>
-
-        <li>
-        <p><strong>Generative Adversarial Networks</strong>
-        <br />
-        - synthetic image generation</p>
-        </li>
     
         </ul>
 
@@ -142,20 +106,10 @@
         <hr />
         
         <ul>
-        <li><strong>[Jan 2024]</strong> Skin lesions deep learning <a href="assets/pdfs/CAD_DL_Presentation_2.pdf">project</a> is successfully presented at Computed Aided Diagnosis Project Defence.</li>
-        <li><strong>[Jan 2024]</strong> One <a href="assets/pdfs/Automatic_Ecography_Poster.pdf">research poster</a> is successfully presented at Computed Aided Surgery and Medical Robotics Poster Session.</li>
-        <li><strong>[Nov 2023]</strong> Lung Segmentation <a href="assets/pdfs/Lung_Segmentation_Paper.pdf">Paper</a> is successfully presented at Computed Aided Diagnosis Project Defence.</li>
-        <li><strong>[Nov 2023]</strong> Skin lesions <a href="assets/pdfs/CAD_Presentation_1.pdf">project</a> is successfully presented at Computed Aided Diagnosis Defence.</li>
-        <li><strong>[Sep 2023]</strong> I started third semester of M.Sc. degree in Medical Imaging at University of Girona, Spain.</li>
-        <li><strong>[Jun 2023]</strong> Breast mass detection <a href="assets/pdfs/Breast_Mass_Detection_Report.pdf">paper</a> is presented at Image Processing Project Defence.</li>
-        <li><strong>[Jun 2023]</strong> Skin lesions <a href="assets/pdfs/Skin_Lesion_Classification_Report.pdf">paper</a> is successfully presented at Machine Learning Project Defence.</li>
-        <li><strong>[May 2023]</strong> Winner of <a href="https://github.com/ZainAmin/Classification-Challenge-on-Alzheimer-Disease-using-MRI-and-Gene-Expression-Data">Alzheimer disease classification challenge</a> by the Italian National Research Council, Italy.</li>
-        <li><strong>[April 2023]</strong> One <a href="https://ieeexplore.ieee.org/abstract/document/10157211">paper</a> is accepted to <a href="https://ieeexplore.ieee.org/abstract/document/10157211">11th IEEE International Workshop on Biometrics and Forensics, </a>Barcelona, Spain.</li>
-        <li><strong>[Feb 2023]</strong> I started second semester of M.Sc. degree in Medical Imaging at the University of Cassino and Southern Lazio, Italy.</li>
-        <li><strong>[Jan 2023]</strong> One <a href="assets/pdfs/dsp_research_poster.pdf">research poster</a> is successfully presented on parkinson disease and EEG signals.</li>
-        <li><strong>[Jan 2023]</strong> One <a href="assets/pdfs/ip_research_poster.pdf">research poster</a> is successfully presented on brain tumor MRI images.</li>
-        <li><strong>[Dec 2022]</strong> One <a href="assets/pdfs/Medical_Sensor_Report.pdf">paper</a> is successfully presented at MAIA Medical Sensors Project Defence.</li>
-        <li><strong>[Sep 2022]</strong> I started my M.Sc. degree in Medical Imaging at the Université de Bourgogne, France.</li>
+        <li><strong>[Jan 2026]</strong> I defended my master thesis at the Agricultural University of Athens (AUA), Greece.</li>
+        <li><strong>[Sep 2025]</strong> I started third semester (specialization) of M.Sc. degree in Marine Biotechnology at the La Rochelle University (LRUniv), France.</li>
+        <li><strong>[Jan 2025]</strong> I started second semester of M.Sc. degree in Marine Biotechnology at the La Rochelle University (LRUniv), France.</li>
+        <li><strong>[Sep 2024]</strong> I started my M.Sc. degree in Marine Biotechnology at the Catolic University of Valencia Sant Vicente Martyr (UCV-SVM), Spain.</li>
         </ul>
 
 
